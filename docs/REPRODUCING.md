@@ -1,5 +1,7 @@
 # Reproducing the experiments
 
+We used four example images to compare the full method with versions without blending, without feathering, and with doubled motion.
+
 Run all commands from the repository root with Python 3.11 or newer and an activated virtual environment.
 
 ```bash
@@ -33,10 +35,6 @@ The river benchmark also uses maximum image dimensions of 256, 512, and 768 pixe
 - [figures/](../results/figures/) contains pipeline views, selected frames, and comparison plots.
 
 `seam_ratio` is the last-to-first mean absolute frame difference divided by the median adjacent-frame difference. The differences are measured inside the painted region on RGB frames before GIF quantization. `static_max_error` measures the maximum change outside that region. `boundary_change_mae` measures change on painted pixels touching the unpainted region. These diagnostics describe temporal continuity and spatial stability; they do not measure visual realism.
-
-## Report coverage
-
-The bundled evaluation reproduces the basic method, Table I ablations, and resolution benchmarks. The offline dynamic-programming frame-selection experiment in Section IV-D and Table II of the final report is not included in this repository. Its script and recorded results are needed to reproduce that experiment; the editor and evaluation script here use uniformly spaced frames.
 
 ## Quick check
 

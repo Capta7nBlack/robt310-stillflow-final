@@ -2,7 +2,7 @@
 
 ROBT310 Image Processing, Group 2, Nazarbayev University.
 
-Paint a region, draw motion arrows, preview a loop, and export an animated GIF. The dense flow field, inverse warp, bilinear sampler, mask feathering, and temporal blending are implemented directly in NumPy. No trained model, GPU, or optical-flow library is needed.
+We built Stillflow to turn a single photo into a short looping GIF. Paint a region, draw motion arrows, preview the loop, and export it. We implemented the flow field, backward warp, bilinear sampling, mask feathering, and temporal blending in NumPy. The program runs on a CPU.
 
 ![The Stillflow editor](results/figures/editor.png)
 
@@ -71,7 +71,7 @@ python -m pip install -r requirements-dev.txt
 python -m pytest
 ```
 
-## Reproduce the results
+## Reproduce the included results
 
 After installing `requirements-dev.txt`, run:
 
@@ -79,7 +79,7 @@ After installing `requirements-dev.txt`, run:
 python scripts/evaluate.py
 ```
 
-This regenerates the four example animations, their ablations, diagnostic figures, and the JSON/CSV measurements in `results/`. Recorded timings depend on the machine. See [reproduction notes](docs/REPRODUCING.md) for settings, metric definitions, and coverage of the report experiments.
+This regenerates the four example animations, their ablations, figures, and JSON/CSV measurements in `results/`. Timings depend on the machine. The [reproduction notes](docs/REPRODUCING.md) explain the settings and measurements.
 
 ## Repository guide
 
@@ -103,4 +103,4 @@ MIT. Photographs: public-domain NPS sources with individual credits in the sourc
 
 ## Acknowledgements
 
-The prototype and documentation were developed with AI coding assistance.
+We used AI coding assistance for the prototype and documentation.
